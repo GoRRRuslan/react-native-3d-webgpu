@@ -92,8 +92,8 @@ App id `com.gorrr.mysterywatch.r3f`, scheme `mysterywatchr3f`.
 ### Installation and first run
 
 ```bash
-git clone https://github.com/GoRRRuslan/boxConceptOfProof-2
-cd boxConceptOfProof-2
+git clone https://github.com/GoRRRuslan/react-native-3d-webgpu
+cd react-native-3d-webgpu
 
 # Install dependencies (three.js and R3F come from npm, nothing else to download)
 yarn install
@@ -431,7 +431,7 @@ Environment variables (build time): `EXPO_PUBLIC_SHOW_PERFORMANCE=1` (FPS overla
 ## 9. Project Structure
 
 ```
-boxConceptOfProof-2/
+react-native-3d-webgpu/
 ├── CLAUDE.md                         # project rules (adapted from the reference app)
 ├── app.config.ts                     # Expo config (dynamic; plugins incl. expo-audio)
 ├── babel.config.js · metro.config.js # aliases, worklets plugin, .glb assets, three ES build
